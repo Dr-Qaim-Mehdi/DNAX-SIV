@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "DNAX-SIV: code and results for 'Base-wise DNA coding adds no nonlinearity'"
+version: 1.0.0
+date-released: 2026-12-30
+license: MIT
+repository-code: "https://github.com/Dr-Qaim-Mehdi/DNAX-SIV"
+authors:
+  - family-names: Rizvi
+    given-names: Qaim Mehdi
+    affiliation: "Department of CSE-CSDS, Brainware University, Kolkata, India"
+    orcid: "https://orcid.org/0000-0002-0443-5314"
+  - family-names: Palit
+    given-names: Nishita
+    affiliation: "Department of CSE-CSDS, Brainware University, Kolkata, India"

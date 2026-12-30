@@ -1,0 +1,12 @@
+{
+  "title": "DNAX-SIV: code and results for 'Base-wise DNA coding adds no nonlinearity: algebraic cryptanalysis of DNA-based image ciphers and a secure reference design'",
+  "upload_type": "software",
+  "description": "<p>Code, experiment scripts and raw results for the manuscript by Q. M. Rizvi and N. Palit (under review). The paper proves that every invertible operation on one DNA base is affine over GF(2), gives a generic chosen-plaintext attack on DNA-based image ciphers whose keystreams do not depend on the image, and presents DNAX-SIV, a reference design with an HMAC-SHA-256 synthetic IV and ChaCha20 keystreams.</p><p>DNAX-SIV is a research reference design, not a replacement for standard authenticated encryption.</p>",
+  "creators": [
+    {"name": "Rizvi, Qaim Mehdi", "affiliation": "Brainware University", "orcid": "0000-0002-0443-5314"},
+    {"name": "Palit, Nishita", "affiliation": "Brainware University"}
+  ],
+  "license": "MIT",
+  "keywords": ["image encryption", "DNA coding", "cryptanalysis", "chosen-plaintext attack", "synthetic IV", "authenticated encryption"],
+  "version": "1.0.0"
+}

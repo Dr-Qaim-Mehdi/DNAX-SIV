@@ -1,0 +1,30 @@
+{
+ "cipher bit": {
+  "trials": 1000,
+  "rejected": 1000
+ },
+ "tag bit": {
+  "trials": 1000,
+  "rejected": 1000
+ },
+ "nonce bit": {
+  "trials": 1000,
+  "rejected": 1000
+ },
+ "metadata": {
+  "trials": 1000,
+  "rejected": 1000
+ },
+ "pixel swap": {
+  "trials": 1000,
+  "rejected": 1000
+ },
+ "shape": {
+  "trials": 1000,
+  "rejected": 1000
+ },
+ "none": {
+  "trials": 1000,
+  "rejected": 0
+ }
+}

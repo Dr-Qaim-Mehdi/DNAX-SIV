@@ -1,0 +1,7 @@
+{
+ "Synthetic IV (HMAC-SHA-256)": 5.573374990490265,
+ "Key schedule (ChaCha20)": 16.538416995899752,
+ "Permutation": 78.6149580089841,
+ "DNA-XOR layer": 12.108541995985433,
+ "Plain XOR instead": 1.314167006057687
+}

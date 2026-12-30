@@ -1,0 +1,84 @@
+{
+ "permutations_affine": 24,
+ "xor": {
+  "combinations": 256,
+  "affine": 256,
+  "distinct_maps": 8,
+  "distinct_linear_parts": 2,
+  "linear_parts": [
+   [
+    1,
+    2
+   ],
+   [
+    2,
+    1
+   ]
+  ]
+ },
+ "add": {
+  "combinations": 256,
+  "affine": 256,
+  "distinct_maps": 24,
+  "distinct_linear_parts": 6,
+  "linear_parts": [
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    3,
+    1
+   ],
+   [
+    3,
+    2
+   ]
+  ]
+ },
+ "sub": {
+  "combinations": 256,
+  "affine": 256,
+  "distinct_maps": 24,
+  "distinct_linear_parts": 6,
+  "linear_parts": [
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    3,
+    1
+   ],
+   [
+    3,
+    2
+   ]
+  ]
+ },
+ "roundtrip_tests": "pass"
+}
