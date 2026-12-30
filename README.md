@@ -1,5 +1,7 @@
 # DNAX-SIV
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25798373.svg)](https://doi.org/10.5281/zenodo.25798373)
+
 Code, experiment scripts and raw results for the manuscript
 
 > Q. M. Rizvi and N. Palit, *Base-wise DNA coding adds no nonlinearity: algebraic cryptanalysis of DNA-based image ciphers and a secure reference design* (under review).
@@ -40,4 +42,4 @@ The Kodak images are the widely used Kodak Lossless True Color Image Suite, redi
 
 ## License
 
-The code is released under the MIT License (see `LICENSE`). If you use it, please cite the archived release (see `CITATION.cff`).
+The code is released under the MIT License (see `LICENSE`). If you use it, please cite the archived release, https://doi.org/10.5281/zenodo.25798373 (see `CITATION.cff`).

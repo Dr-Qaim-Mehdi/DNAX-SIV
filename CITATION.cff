@@ -4,6 +4,7 @@ title: "DNAX-SIV: code and results for 'Base-wise DNA coding adds no nonlinearit
 version: 1.0.0
 date-released: 2026-12-30
 license: MIT
+doi: 10.5281/zenodo.25798373
 repository-code: "https://github.com/Dr-Qaim-Mehdi/DNAX-SIV"
 authors:
   - family-names: Rizvi
